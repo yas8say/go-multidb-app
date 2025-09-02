@@ -1,0 +1,6 @@
+# configs/tenants.yaml
+tenants:
+  tenant1: "tenant1.db"
+  tenant2: "tenant2.db"
+  tenant3: "tenant3.db"
+
